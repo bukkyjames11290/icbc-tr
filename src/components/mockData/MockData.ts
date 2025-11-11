@@ -193,8 +193,8 @@ export const mockAccounts: Account[] = [
       fullName: 'Crystal Burkhammer',
       email: 'c*@gmail.com',
       dateCreated: '9/3/2025', // m/d/y
-      username: "crystalB001",
-      password: "Great@God0104",
+      username: 'crystalB001',
+      password: 'Great@God0104'
     },
     bank_details: {
       account_type: 'Checking',
@@ -232,7 +232,43 @@ export const mockAccounts: Account[] = [
         description: 'Wire Transfer from Aleksandr Anderi - XXXXXX3779',
         status: 'Success',
         amount_usd: 1000000.0
+      }
+    ]
+  },
+  {
+    account_id: 'ACC003',
+    holder: {
+      fullName: 'Crystal Morgan',
+      email: 'c*@gmail.com',
+      dateCreated: '11/11/2025', // m/d/y
+      username: "Crystal08",
+      password: "Morgan0808",
+    },
+    bank_details: {
+      account_type: 'Checking',
+      isAccountNumber: true,
+      balance_usd: 2620000.0
+    },
+    transaction_mgs_code: {
+      transaction_text_msg: 'To continue this transaction, please enter the code sent to you',
+      transaction_code: '2378',
+      headerText: 'Dear Valued Customer,',
+      lastStepText: 'Your account is on hold. You cannot make transactions right now. Please contact our customer service team for assistance.',
+      wireDate: true
+    },
+    transaction_history: [
+      {
+        dateTime: 'October 27, 2025',
+        description: 'Wire Transfer - XXXXXX3664',
+        status: 'Success',
+        amount_usd: 1200000.0
       },
+      {
+        dateTime: 'August 3, 2025',
+        description: 'Wire Transfer - XXXXXX3779',
+        status: 'Success',
+        amount_usd: 1420000.0
+      }
     ]
   }
 ];
